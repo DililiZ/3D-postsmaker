@@ -1,0 +1,5 @@
+{
+  "name": "NeonLingo 风格生成器",
+  "description": "为浏览器插件和软件产品设计的视觉营销生成器，支持小红书尺寸、3D浏览器模型和批量导出。",
+  "requestFramePermissions": []
+}
